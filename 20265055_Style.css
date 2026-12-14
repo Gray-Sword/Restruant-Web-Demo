@@ -1,0 +1,81 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+background: #F3E2C1 url('Assets/Tent.jpeg') no-repeat center / cover fixed;
+  font-family: Arial, sans-serif;
+}
+
+#main-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+#welcome-title {
+  width: 80%;
+  max-width: 900px;
+  margin: 25px auto;
+  padding: 18px 20px;
+  text-align: center;
+  font-size: 2rem;
+  color: #E5A93C;
+  background-color: rgba(43, 26, 16, 0.88);
+  border: 3px solid #E5A93C;
+  box-shadow: 5px 5px 0px #2B1A10;
+  text-shadow: 3px 3px 0px #2B1A10;
+  letter-spacing: 1px;
+}
+
+#food-menu {
+  width: 220px;                   
+  height: 220px;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;                  
+  border: 3px solid #7A4B2A;
+  box-shadow: 3px 3px 0px #4A2E1B;
+}
+
+#desc {
+  margin-top: 16px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #FFF9EE;
+}
+
+#price {
+  display: inline-block;
+  margin-top: 16px;
+  width: 150px;
+  padding: 12px 10px;
+  background-color: #C2593B;
+  color: #FFF9EE;
+  font-weight: bold;
+  font-size: 0.95rem;
+  border: 3px solid #E5A93C;
+  box-shadow: 4px 4px 0px #2B1A10;
+}
+
+table {
+  width: 80%;
+  max-width: 900px;
+  margin: 30px auto;               
+  border-collapse: collapse;
+  table-layout: fixed;            
+}
+
+th, td {
+  border: 2px solid #E5A93C;       
+  padding: 12px;
+  text-align: center;
+  color: #FFF9EE;                  
+  background-color: rgba(43, 26, 16, 0.72); 
+}
+
+td {
+  height: 250px;                   
+}
